@@ -41,4 +41,12 @@ The example intentionally distinguishes an approved decision from a later propos
 
 Inspired by [Jake Van Clief's Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology), the [ICM paper co-authored with David McDermott](https://arxiv.org/abs/2603.16021), and [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). Thanks to the authors for sharing these ideas. This is an independently written example, not their official implementation or a claim of endorsement.
 
-Free to use and share with attribution. No API key, database or external service is required by the template; your AI tool may have its own costs. This repository contains synthetic examples only, not the author's private workspace. It is an educational starter, not a production-ready security or retrieval system.
+No API key, database or external service is required by the template; your AI tool may have its own costs. This repository contains synthetic examples only, not the author's private workspace. It is an educational starter, not a production-ready security or retrieval system.
+
+## License
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+Copyright © 2026 Dmytro Nedvetskyi. The original documentation, template and synthetic example content in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You can use, share and adapt them, including commercially, subject to the license's attribution, license-link and change-notice requirements. Linked third-party materials remain under their respective terms.
+
+See the [complete license text](LICENSE).

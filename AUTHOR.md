@@ -11,6 +11,8 @@ Dmytro Nedvetskyi is a senior engineering leader based in Warsaw, Poland, focuse
 
 ## Cite the project
 
-Nedvetskyi, D. (2026). *Git-native Intelligence Starter Kit*, v0.1.1. GitHub. https://github.com/DeNilok/git-native-intelligence-starter-kit
+Nedvetskyi, D. (2026). *Git-native Intelligence Starter Kit*, v0.1.2. GitHub. https://github.com/DeNilok/git-native-intelligence-starter-kit
 
 The starter credits Jake Van Clief, David McDermott and Andrej Karpathy for the ideas it builds upon. See the [complete guide](Git_Native_Intelligence_Starter_Kit.md) for precise references and [citation metadata](CITATION.cff) for this project's attribution.
+
+Original content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE).

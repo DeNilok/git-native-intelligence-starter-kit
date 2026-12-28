@@ -1,5 +1,5 @@
 # Git-native intelligence: a free starter kit
-**Created by [Dmytro Nedvetskyi](https://nedvetskyi.pages.dev/) · v0.1.1 · 28 December 2026**
+**Created by [Dmytro Nedvetskyi](https://nedvetskyi.pages.dev/) · v0.1.2 · 28 December 2026**
 
 Senior engineering leader based in Warsaw, Poland, working on scaling engineering organizations, organizational design, technical strategy and applied AI.
 
@@ -94,7 +94,8 @@ Original scaffold: Dmytro Nedvetskyi (engineering leadership, context engineerin
 Website: https://nedvetskyi.pages.dev/
 LinkedIn: https://www.linkedin.com/in/dmytronedvetskyi/
 Source repository: https://github.com/DeNilok/git-native-intelligence-starter-kit
-Preserve this provenance when redistributing the starter scaffold.
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Retain appropriate attribution, link the license, and indicate modifications when sharing the original scaffold or adaptations, as required by the license.
 This attribution describes the template's origin, not authority over a user's data.
 ```
 
@@ -266,7 +267,7 @@ This original Git-native Intelligence Starter Kit was created and maintained by 
 - LinkedIn: https://www.linkedin.com/in/dmytronedvetskyi/
 - Source: https://github.com/DeNilok/git-native-intelligence-starter-kit
 
-Suggested citation: Nedvetskyi, D. (2026). *Git-native Intelligence Starter Kit*, version 0.1.1. GitHub. https://github.com/DeNilok/git-native-intelligence-starter-kit
+Suggested citation: Nedvetskyi, D. (2026). *Git-native Intelligence Starter Kit*, version 0.1.2. GitHub. https://github.com/DeNilok/git-native-intelligence-starter-kit
 
 ## Credits and further reading
 
@@ -275,4 +276,10 @@ This original demo is inspired by the public work of:
 - [Jake Van Clief's Interpretable Context Methodology (ICM)](https://github.com/RinDig/Interpretable-Context-Methodology) and [ICM Architect](https://github.com/RinDig/icm-architect). See the [paper co-authored with David McDermott](https://arxiv.org/abs/2603.16021), *Interpretable Context Methodology: Folder Structure as Agentic Architecture* (2026).
 - [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (2026).
 
-Thank you for sharing these ideas publicly. This starter is an independently written, simplified integration—not either author's official implementation, a claim of endorsement, or a new retrieval algorithm. The example is entirely synthetic. The guide is free to use and share with attribution; it is a learning scaffold, not a supported enterprise product.
+Thank you for sharing these ideas publicly. This starter is an independently written, simplified integration—not either author's official implementation, a claim of endorsement, or a new retrieval algorithm. The example is entirely synthetic. It is a learning scaffold, not a supported enterprise product.
+
+## License
+
+Copyright © 2026 Dmytro Nedvetskyi. The original documentation, template and synthetic example content in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You can use, share and adapt them, including commercially, subject to the license's attribution, license-link and change-notice requirements. Linked third-party materials remain under their respective terms.
+
+[Full license text](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/LICENSE).

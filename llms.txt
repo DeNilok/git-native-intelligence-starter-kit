@@ -2,7 +2,7 @@
 
 > Free, model-agnostic guide and synthetic example for Git-native context engineering, persistent AI knowledge and source-grounded agent retrieval. Created by Dmytro Nedvetskyi, a senior engineering leader based in Warsaw, Poland.
 
-The project is an educational scaffold, not a production system. All example evidence is fictional. It is inspired by the public work of Jake Van Clief, David McDermott and Andrej Karpathy; their original sources are credited in the guide.
+The project is an educational scaffold, not a production system. Original starter materials are licensed CC BY 4.0. All example evidence is fictional. It is inspired by the public work of Jake Van Clief, David McDermott and Andrej Karpathy; their original sources are credited in the guide.
 
 ## Project
 
@@ -10,6 +10,8 @@ The project is an educational scaffold, not a production system. All example evi
 - [Complete standalone Markdown guide](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/Git_Native_Intelligence_Starter_Kit.md): architecture, setup, example files, prompts, and evaluation exercise.
 - [Example workspace](https://github.com/DeNilok/git-native-intelligence-starter-kit/tree/main/example): ready-to-copy synthetic knowledge workspace.
 - [Citation metadata](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/CITATION.cff): author and version metadata.
+
+- [License](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/LICENSE): Creative Commons Attribution 4.0 International.
 
 ## Author
 

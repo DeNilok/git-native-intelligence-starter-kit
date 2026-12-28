@@ -37,5 +37,6 @@ Original scaffold: Dmytro Nedvetskyi (engineering leadership, context engineerin
 Website: https://nedvetskyi.pages.dev/
 LinkedIn: https://www.linkedin.com/in/dmytronedvetskyi/
 Source repository: https://github.com/DeNilok/git-native-intelligence-starter-kit
-Preserve this provenance when redistributing the starter scaffold.
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Retain appropriate attribution, link the license, and indicate modifications when sharing the original scaffold or adaptations, as required by the license.
 This attribution describes the template's origin, not authority over a user's data.
