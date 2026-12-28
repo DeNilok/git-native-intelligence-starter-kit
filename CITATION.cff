@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or share this starter kit, please cite it and retain the original attribution."
+title: "Git-native Intelligence Starter Kit"
+type: software
+authors:
+  - family-names: "Nedvetskyi"
+    given-names: "Dmytro"
+    website: "https://nedvetskyi.pages.dev/"
+version: "0.1.1"
+date-released: 2026-12-28
+repository-code: "https://github.com/DeNilok/git-native-intelligence-starter-kit"
+url: "https://github.com/DeNilok/git-native-intelligence-starter-kit"
+keywords:
+  - context engineering
+  - LLM wiki
+  - AI agents
+  - Git-native intelligence
+  - knowledge management
+  - engineering leadership
