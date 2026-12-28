@@ -13,6 +13,14 @@ The project is an educational scaffold, not a production system. Original starte
 
 - [License](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/LICENSE): Creative Commons Attribution 4.0 International.
 
+## Applied workshop and implementation
+- [Atlas workshop](https://github.com/DeNilok/git-native-intelligence-starter-kit/tree/main/workshop): synthetic enterprise AI pilot, authority, effective dates, multi-source reasoning and two subsequent records.
+- [Architecture](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/docs/architecture.md): layers, tradeoffs, lifecycle, RAG and failure modes.
+- [Operations handbook](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/docs/operations.md): reusable prompts, source governance and review cadence.
+- [Templates](https://github.com/DeNilok/git-native-intelligence-starter-kit/tree/main/templates): copyable workspace contract, source, topic, state, registry and change-review formats.
+- [Evaluation](https://github.com/DeNilok/git-native-intelligence-starter-kit/tree/main/workshop/evaluation): protocol and blank result sheets; do not expose the facilitator answer key to participants.
+- [Companion article](https://nedvetskyi.pages.dev/writing/context-engineering-llm-wiki-git/): exploratory pilot with an external repeat, distinct from the Atlas workshop.
+
 ## Author
 
 - [Author attribution](https://github.com/DeNilok/git-native-intelligence-starter-kit/blob/main/AUTHOR.md): project creator and public identity.
